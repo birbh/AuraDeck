@@ -50,7 +50,23 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -132,12 +148,12 @@
         "max_error": 0.005,
         "min_clearance": 0.1,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.25,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
-        "min_microvia_diameter": 0.2,
-        "min_microvia_drill": 0.1,
+        "min_hole_to_hole": 0.1,
+        "min_microvia_diameter": 0.15,
+        "min_microvia_drill": 0.2,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
@@ -146,7 +162,7 @@
         "min_track_width": 0.1,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.25,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -237,7 +253,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "V4-2-26"
+      "sch_revision": ""
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -485,7 +501,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "walkmini.kicad_pro",
+    "filename": "aura.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -523,6 +539,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
+      "step": "../CAD/PCB/pcb_no_components.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -810,18 +827,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "walkmini.kicad_sch",
-        "name": "Root",
+        "filename": "aura.kicad_sch",
+        "name": "aura",
         "uuid": "2286036a-bb18-43dd-a074-0b4ac5ae936a"
       }
     ],
-    "used_designators": "",
+    "used_designators": "Q1,C20,C23,C27-33,SW7-8,J3-4,BT1-2,H1-4,R14-18,R20-25,LS2,CON1,L1,#FLG2-3,IC1,D1-7,#PWR15,#PWR30,#PWR44",
     "variants": []
   },
   "sheets": [
     [
       "2286036a-bb18-43dd-a074-0b4ac5ae936a",
-      "Root"
+      "aura"
     ]
   ],
   "text_variables": {},
