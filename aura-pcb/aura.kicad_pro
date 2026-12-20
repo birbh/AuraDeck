@@ -539,7 +539,7 @@
       "netlist": "",
       "plot": "gerbers/",
       "specctra_dsn": "",
-      "step": "../CAD/PCB/pcb_full.step",
+      "step": "../CAD/PCB/pcb_no_components.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
