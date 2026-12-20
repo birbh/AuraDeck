@@ -74,6 +74,8 @@ Main screen shows active song name,volume,elapsed time and track number with the
 
 ### CAD: 
 Link:  [Fusion360](https://a360.co/4B1rhYc))
+
+Img:
 <img width="442" height="649" alt="Screenshot 2026-12-21 at 1 07 15 AM" src="https://github.com/user-attachments/assets/100e5881-d62d-483d-92e7-43d5adbc4045" />
 <img width="486" height="648" alt="Screenshot 2026-12-21 at 1 07 36 AM" src="https://github.com/user-attachments/assets/821feba0-7fde-4d0b-bb32-7dd7d7918730" />
 <img width="436" height="638" alt="Screenshot 2026-12-21 at 1 07 54 AM" src="https://github.com/user-attachments/assets/73424409-fde7-48e9-b2c9-3a47f0b410ca" />
